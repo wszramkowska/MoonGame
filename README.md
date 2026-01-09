@@ -1,7 +1,11 @@
 # MoonGame
 Collaborative Project
 
-Link to Project: https://github.com/isyvanenko/To-The-Moon
+Link to Github Repo: https://github.com/isyvanenko/To-The-Moon
+
+Link to Project Build : https://ucreative-my.sharepoint.com/:u:/g/personal/2106125_students_ucreative_ac_uk/IQCIhUeRTjc_TLLhgTbI2gkRAXzZ3D9HedgXLwo7Nnusmkw?e=7GlUPw
+
+I attended To The Moon Hackathon in a team of 5 and will be using this as my collaborative project for this Unit. We had a balanced team of one Game Artist, two Game Designers and two Game Developers which I think was a good simulation of real life team environments within Game Development, and an opportunity to work with other specialists. The project was completed over 2 days and 1 night whic was a real test of our focus, technical skills and ability to collaborate.
 
 Due to technical issues with hotel wifi I had to use a colleagues spare laptop to work on the project. This meant my commits did not come under my name. I have tried my best to select my commits however it is difficult to discern who was responsible for the branch merges. This is a log of my contributions:
 
@@ -20,11 +24,18 @@ I implemented button logic for starting the game, resuming play, restarting the 
 
 The UI logic and visual layout were kept separate to support collaboration. Once the core functionality was complete, my collaborator adjusted the layout and added visual assets. This allowed us to iterate on the menu design based on feedback without needing to rework the underlying logic.
 
+![Menus GIF](assets/moon-game-menus.gif)
+
+*Figure 1. Working Game Menus, visuals not by me*
+
+
 ## Audio Implementation
 
 I selected and implemented the background music for the level to support the game’s humour and goofiness. The music was added as a looping ambient sound that plays during gameplay.
 
 Due to the short development time, audio was kept minimal. With more time, I would add event-based sound effects such as footsteps, enemy sounds, and metallic interaction audio for the spaceship environment. These additions would improve player feedback and immersion.
+
+
 
 ## First-Person Camera Conversion
 
@@ -46,6 +57,10 @@ Once the locations are chosen, the system spawns collectible items at those poin
 
 The system was designed to be flexible and easy to extend. Key values such as item count and item type are exposed, allowing changes without editing logic. The structure also supports future features such as multiple item types or different spawn rules.
 
+![Spawn Manager GIF](assets/moon-game-spawn-system.gif)
+
+*Figure 2. Spawn System*
+
 ## Feedback
 
 We received feeedback, mainly from the event organisers, throughout development which really helped our team stay on track and complete the prototype. I think the most useful feedback came from our initial idea pitch, we had a quick brainstorm with lots of ideas and the event organisers helped us narrow down what is possible within our time limit.
@@ -58,9 +73,21 @@ The game includes player-driven interaction through movement, camera control, an
 
 Considering the very limited development time of one night and one and a half days, I think the project was very successful and I enjoyed working in a team of 5. Everyone did their part which made development faster and easier. I also enjoyed the strict time limit as it really pushed my skills and my ability to focus. 
 
+## Outcome
+
+[![Gameplay demo](https://img.youtube.com/vi/mxwA9i9-hys/0.jpg)](https://youtu.be/mxwA9i9-hys)
+
+Link: https://youtu.be/mxwA9i9-hys
+
+*Figure 3. Final Outcome*
+
+
+
 
 
 ### Declared Assets:
+
+Humor Comic Silly Background Music | Royalty-free Music (s.d.) At: https://pixabay.com/music/sneaky-humor-comic-silly-background-music-373168/ (Accessed  03/01/2026).
 
 Chat GPT: used for summarising contributions concisely
 
