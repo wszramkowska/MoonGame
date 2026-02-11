@@ -89,7 +89,6 @@ Link: https://youtu.be/mxwA9i9-hys
 
 Humor Comic Silly Background Music | Royalty-free Music (s.d.) At: https://pixabay.com/music/sneaky-humor-comic-silly-background-music-373168/ (Accessed  03/01/2026).
 
-Chat GPT: used for summarising contributions concisely
 
 
 
